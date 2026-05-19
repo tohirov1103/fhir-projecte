@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0006",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1006"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Akbarov",
+      "given": [
+        "Dilnoza"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1987-05-26",
+  "active": true
+}

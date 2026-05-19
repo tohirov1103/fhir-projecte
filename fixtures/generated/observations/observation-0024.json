@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0024",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8867-4",
+        "display": "Heart rate"
+      }
+    ],
+    "text": "Heart rate"
+  },
+  "subject": {
+    "reference": "Patient/patient-0004",
+    "display": "Dilnoza Tursunov"
+  },
+  "effectiveDateTime": "2026-05-05T14:14:53.673101Z",
+  "valueQuantity": {
+    "value": 58.2,
+    "unit": "beats/minute",
+    "system": "http://unitsofmeasure.org",
+    "code": "/min"
+  }
+}

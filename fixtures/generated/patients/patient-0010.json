@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0010",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1010"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Nazarova",
+      "given": [
+        "Sevara"
+      ]
+    }
+  ],
+  "gender": "unknown",
+  "birthDate": "1957-07-03",
+  "active": true
+}

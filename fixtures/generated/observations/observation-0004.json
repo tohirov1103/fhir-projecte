@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0004",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8480-6",
+        "display": "Systolic blood pressure"
+      }
+    ],
+    "text": "Systolic blood pressure"
+  },
+  "subject": {
+    "reference": "Patient/patient-0005",
+    "display": "Dilnoza Saidov"
+  },
+  "effectiveDateTime": "2026-04-18T14:14:53.672826Z",
+  "valueQuantity": {
+    "value": 100.0,
+    "unit": "mmHg",
+    "system": "http://unitsofmeasure.org",
+    "code": "mm[Hg]"
+  }
+}

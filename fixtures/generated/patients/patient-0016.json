@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0016",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1016"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Nazarova",
+      "given": [
+        "Aziza"
+      ]
+    }
+  ],
+  "gender": "unknown",
+  "birthDate": "1990-03-18",
+  "active": true
+}

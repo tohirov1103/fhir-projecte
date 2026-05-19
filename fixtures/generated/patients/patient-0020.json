@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0020",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1020"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Tursunov",
+      "given": [
+        "Madina"
+      ]
+    }
+  ],
+  "gender": "unknown",
+  "birthDate": "1991-08-13",
+  "active": true
+}

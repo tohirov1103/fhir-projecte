@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0010",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "29463-7",
+        "display": "Body weight"
+      }
+    ],
+    "text": "Body weight"
+  },
+  "subject": {
+    "reference": "Patient/patient-0004",
+    "display": "Dilnoza Tursunov"
+  },
+  "effectiveDateTime": "2026-04-22T14:14:53.672908Z",
+  "valueQuantity": {
+    "value": 55.3,
+    "unit": "kg",
+    "system": "http://unitsofmeasure.org",
+    "code": "kg"
+  }
+}

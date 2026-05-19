@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0018",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1018"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Saidov",
+      "given": [
+        "Dilnoza"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1970-01-08",
+  "active": true
+}

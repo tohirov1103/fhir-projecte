@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0007",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1007"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Saidov",
+      "given": [
+        "Bekzod"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1977-06-09",
+  "active": true
+}

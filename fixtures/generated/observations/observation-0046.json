@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0046",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8480-6",
+        "display": "Systolic blood pressure"
+      }
+    ],
+    "text": "Systolic blood pressure"
+  },
+  "subject": {
+    "reference": "Patient/patient-0019",
+    "display": "Madina Akbarov"
+  },
+  "effectiveDateTime": "2026-04-15T14:14:53.673395Z",
+  "valueQuantity": {
+    "value": 98.4,
+    "unit": "mmHg",
+    "system": "http://unitsofmeasure.org",
+    "code": "mm[Hg]"
+  }
+}

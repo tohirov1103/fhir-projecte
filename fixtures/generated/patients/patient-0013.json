@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0013",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1013"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Tursunov",
+      "given": [
+        "Aziza"
+      ]
+    }
+  ],
+  "gender": "female",
+  "birthDate": "2005-02-13",
+  "active": true
+}

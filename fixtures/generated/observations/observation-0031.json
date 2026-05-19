@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0031",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "29463-7",
+        "display": "Body weight"
+      }
+    ],
+    "text": "Body weight"
+  },
+  "subject": {
+    "reference": "Patient/patient-0016",
+    "display": "Aziza Nazarova"
+  },
+  "effectiveDateTime": "2026-05-07T14:14:53.673206Z",
+  "valueQuantity": {
+    "value": 51.1,
+    "unit": "kg",
+    "system": "http://unitsofmeasure.org",
+    "code": "kg"
+  }
+}

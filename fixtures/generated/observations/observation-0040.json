@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0040",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8867-4",
+        "display": "Heart rate"
+      }
+    ],
+    "text": "Heart rate"
+  },
+  "subject": {
+    "reference": "Patient/patient-0008",
+    "display": "Dilnoza Rakhimova"
+  },
+  "effectiveDateTime": "2026-04-23T14:14:53.673318Z",
+  "valueQuantity": {
+    "value": 79.3,
+    "unit": "beats/minute",
+    "system": "http://unitsofmeasure.org",
+    "code": "/min"
+  }
+}

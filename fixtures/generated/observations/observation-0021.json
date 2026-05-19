@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0021",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "29463-7",
+        "display": "Body weight"
+      }
+    ],
+    "text": "Body weight"
+  },
+  "subject": {
+    "reference": "Patient/patient-0020",
+    "display": "Madina Tursunov"
+  },
+  "effectiveDateTime": "2026-05-06T14:14:53.673062Z",
+  "valueQuantity": {
+    "value": 105.4,
+    "unit": "kg",
+    "system": "http://unitsofmeasure.org",
+    "code": "kg"
+  }
+}

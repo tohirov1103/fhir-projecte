@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0032",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "29463-7",
+        "display": "Body weight"
+      }
+    ],
+    "text": "Body weight"
+  },
+  "subject": {
+    "reference": "Patient/patient-0014",
+    "display": "Sevara Saidov"
+  },
+  "effectiveDateTime": "2026-04-22T14:14:53.673220Z",
+  "valueQuantity": {
+    "value": 71.7,
+    "unit": "kg",
+    "system": "http://unitsofmeasure.org",
+    "code": "kg"
+  }
+}

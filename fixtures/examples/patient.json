@@ -1,0 +1,19 @@
+{
+  "resourceType": "Patient",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1001"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Karimov",
+      "given": ["Ali"]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1990-04-12",
+  "active": true
+}

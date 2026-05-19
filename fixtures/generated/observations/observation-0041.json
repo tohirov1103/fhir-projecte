@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0041",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "29463-7",
+        "display": "Body weight"
+      }
+    ],
+    "text": "Body weight"
+  },
+  "subject": {
+    "reference": "Patient/patient-0007",
+    "display": "Bekzod Saidov"
+  },
+  "effectiveDateTime": "2026-03-23T14:14:53.673333Z",
+  "valueQuantity": {
+    "value": 48.8,
+    "unit": "kg",
+    "system": "http://unitsofmeasure.org",
+    "code": "kg"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0029",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8867-4",
+        "display": "Heart rate"
+      }
+    ],
+    "text": "Heart rate"
+  },
+  "subject": {
+    "reference": "Patient/patient-0016",
+    "display": "Aziza Nazarova"
+  },
+  "effectiveDateTime": "2026-04-15T14:14:53.673183Z",
+  "valueQuantity": {
+    "value": 61.6,
+    "unit": "beats/minute",
+    "system": "http://unitsofmeasure.org",
+    "code": "/min"
+  }
+}

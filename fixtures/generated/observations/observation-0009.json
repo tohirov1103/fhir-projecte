@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0009",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "29463-7",
+        "display": "Body weight"
+      }
+    ],
+    "text": "Body weight"
+  },
+  "subject": {
+    "reference": "Patient/patient-0018",
+    "display": "Dilnoza Saidov"
+  },
+  "effectiveDateTime": "2026-03-31T14:14:53.672896Z",
+  "valueQuantity": {
+    "value": 86.7,
+    "unit": "kg",
+    "system": "http://unitsofmeasure.org",
+    "code": "kg"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0008",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1008"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Rakhimova",
+      "given": [
+        "Dilnoza"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1956-02-13",
+  "active": true
+}

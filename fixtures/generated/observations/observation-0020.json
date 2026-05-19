@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0020",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8480-6",
+        "display": "Systolic blood pressure"
+      }
+    ],
+    "text": "Systolic blood pressure"
+  },
+  "subject": {
+    "reference": "Patient/patient-0016",
+    "display": "Aziza Nazarova"
+  },
+  "effectiveDateTime": "2026-05-09T14:14:53.673048Z",
+  "valueQuantity": {
+    "value": 109.6,
+    "unit": "mmHg",
+    "system": "http://unitsofmeasure.org",
+    "code": "mm[Hg]"
+  }
+}

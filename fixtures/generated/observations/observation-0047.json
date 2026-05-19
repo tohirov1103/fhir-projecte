@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0047",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8867-4",
+        "display": "Heart rate"
+      }
+    ],
+    "text": "Heart rate"
+  },
+  "subject": {
+    "reference": "Patient/patient-0011",
+    "display": "Jasur Saidov"
+  },
+  "effectiveDateTime": "2026-05-16T14:14:53.673407Z",
+  "valueQuantity": {
+    "value": 84.2,
+    "unit": "beats/minute",
+    "system": "http://unitsofmeasure.org",
+    "code": "/min"
+  }
+}

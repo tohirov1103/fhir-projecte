@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0008",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8867-4",
+        "display": "Heart rate"
+      }
+    ],
+    "text": "Heart rate"
+  },
+  "subject": {
+    "reference": "Patient/patient-0018",
+    "display": "Dilnoza Saidov"
+  },
+  "effectiveDateTime": "2026-04-06T14:14:53.672881Z",
+  "valueQuantity": {
+    "value": 91.0,
+    "unit": "beats/minute",
+    "system": "http://unitsofmeasure.org",
+    "code": "/min"
+  }
+}

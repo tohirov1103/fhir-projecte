@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0017",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1017"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Tursunov",
+      "given": [
+        "Dilnoza"
+      ]
+    }
+  ],
+  "gender": "unknown",
+  "birthDate": "1979-07-09",
+  "active": true
+}

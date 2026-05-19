@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0005",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8867-4",
+        "display": "Heart rate"
+      }
+    ],
+    "text": "Heart rate"
+  },
+  "subject": {
+    "reference": "Patient/patient-0002",
+    "display": "Bekzod Saidov"
+  },
+  "effectiveDateTime": "2026-05-10T14:14:53.672843Z",
+  "valueQuantity": {
+    "value": 86.4,
+    "unit": "beats/minute",
+    "system": "http://unitsofmeasure.org",
+    "code": "/min"
+  }
+}

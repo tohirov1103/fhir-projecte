@@ -1,0 +1,442 @@
+[
+  {
+    "resourceType": "Patient",
+    "id": "patient-0001",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1001"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Karimov",
+        "given": [
+          "Aziza"
+        ]
+      }
+    ],
+    "gender": "male",
+    "birthDate": "1997-05-08",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0002",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1002"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Saidov",
+        "given": [
+          "Bekzod"
+        ]
+      }
+    ],
+    "gender": "unknown",
+    "birthDate": "1956-11-24",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0003",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1003"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Nazarova",
+        "given": [
+          "Aziza"
+        ]
+      }
+    ],
+    "gender": "male",
+    "birthDate": "1977-01-01",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0004",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1004"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Tursunov",
+        "given": [
+          "Dilnoza"
+        ]
+      }
+    ],
+    "gender": "unknown",
+    "birthDate": "1982-10-01",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0005",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1005"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Saidov",
+        "given": [
+          "Dilnoza"
+        ]
+      }
+    ],
+    "gender": "female",
+    "birthDate": "1991-12-18",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0006",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1006"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Akbarov",
+        "given": [
+          "Dilnoza"
+        ]
+      }
+    ],
+    "gender": "male",
+    "birthDate": "1987-05-26",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0007",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1007"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Saidov",
+        "given": [
+          "Bekzod"
+        ]
+      }
+    ],
+    "gender": "male",
+    "birthDate": "1977-06-09",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0008",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1008"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Rakhimova",
+        "given": [
+          "Dilnoza"
+        ]
+      }
+    ],
+    "gender": "male",
+    "birthDate": "1956-02-13",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0009",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1009"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Rakhimova",
+        "given": [
+          "Madina"
+        ]
+      }
+    ],
+    "gender": "male",
+    "birthDate": "1988-05-26",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0010",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1010"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Nazarova",
+        "given": [
+          "Sevara"
+        ]
+      }
+    ],
+    "gender": "unknown",
+    "birthDate": "1957-07-03",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0011",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1011"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Saidov",
+        "given": [
+          "Jasur"
+        ]
+      }
+    ],
+    "gender": "male",
+    "birthDate": "1989-06-19",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0012",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1012"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Karimov",
+        "given": [
+          "Aziza"
+        ]
+      }
+    ],
+    "gender": "female",
+    "birthDate": "1992-04-25",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0013",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1013"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Tursunov",
+        "given": [
+          "Aziza"
+        ]
+      }
+    ],
+    "gender": "female",
+    "birthDate": "2005-02-13",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0014",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1014"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Saidov",
+        "given": [
+          "Sevara"
+        ]
+      }
+    ],
+    "gender": "female",
+    "birthDate": "2003-06-06",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0015",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1015"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Tursunov",
+        "given": [
+          "Madina"
+        ]
+      }
+    ],
+    "gender": "unknown",
+    "birthDate": "1992-05-23",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0016",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1016"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Nazarova",
+        "given": [
+          "Aziza"
+        ]
+      }
+    ],
+    "gender": "unknown",
+    "birthDate": "1990-03-18",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0017",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1017"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Tursunov",
+        "given": [
+          "Dilnoza"
+        ]
+      }
+    ],
+    "gender": "unknown",
+    "birthDate": "1979-07-09",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0018",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1018"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Saidov",
+        "given": [
+          "Dilnoza"
+        ]
+      }
+    ],
+    "gender": "male",
+    "birthDate": "1970-01-08",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0019",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1019"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Akbarov",
+        "given": [
+          "Madina"
+        ]
+      }
+    ],
+    "gender": "unknown",
+    "birthDate": "1967-02-07",
+    "active": true
+  },
+  {
+    "resourceType": "Patient",
+    "id": "patient-0020",
+    "identifier": [
+      {
+        "system": "https://hospital.example/mrn",
+        "value": "MRN-1020"
+      }
+    ],
+    "name": [
+      {
+        "use": "official",
+        "family": "Tursunov",
+        "given": [
+          "Madina"
+        ]
+      }
+    ],
+    "gender": "unknown",
+    "birthDate": "1991-08-13",
+    "active": true
+  }
+]

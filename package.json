@@ -1,0 +1,29 @@
+{
+  "name": "mini-fhir-project",
+  "version": "1.0.0",
+  "main": "dist/main.js",
+  "scripts": {
+    "start:dev": "ts-node-dev --respawn --transpile-only src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "test": "npm run build && node --test tests/*.test.js",
+    "smoke": "bash scripts/smoke.sh",
+    "generate:fixtures": "python3 scripts/generate_fixtures.py --patients 20 --observations 50"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Mini FHIR R4-style API built with NestJS and TypeScript.",
+  "dependencies": {
+    "@nestjs/common": "^11.1.21",
+    "@nestjs/core": "^11.1.21",
+    "@nestjs/platform-express": "^11.1.21",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  }
+}

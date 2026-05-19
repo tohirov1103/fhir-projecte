@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0038",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8480-6",
+        "display": "Systolic blood pressure"
+      }
+    ],
+    "text": "Systolic blood pressure"
+  },
+  "subject": {
+    "reference": "Patient/patient-0015",
+    "display": "Madina Tursunov"
+  },
+  "effectiveDateTime": "2026-05-13T14:14:53.673295Z",
+  "valueQuantity": {
+    "value": 97.8,
+    "unit": "mmHg",
+    "system": "http://unitsofmeasure.org",
+    "code": "mm[Hg]"
+  }
+}

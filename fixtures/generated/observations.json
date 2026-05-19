@@ -1,0 +1,1302 @@
+[
+  {
+    "resourceType": "Observation",
+    "id": "observation-0001",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0015",
+      "display": "Madina Tursunov"
+    },
+    "effectiveDateTime": "2026-05-03T14:14:53.672728Z",
+    "valueQuantity": {
+      "value": 62.0,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0002",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0018",
+      "display": "Dilnoza Saidov"
+    },
+    "effectiveDateTime": "2026-05-03T14:14:53.672780Z",
+    "valueQuantity": {
+      "value": 136.1,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0003",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0014",
+      "display": "Sevara Saidov"
+    },
+    "effectiveDateTime": "2026-04-24T14:14:53.672808Z",
+    "valueQuantity": {
+      "value": 114.9,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0004",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0005",
+      "display": "Dilnoza Saidov"
+    },
+    "effectiveDateTime": "2026-04-18T14:14:53.672826Z",
+    "valueQuantity": {
+      "value": 100.0,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0005",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0002",
+      "display": "Bekzod Saidov"
+    },
+    "effectiveDateTime": "2026-05-10T14:14:53.672843Z",
+    "valueQuantity": {
+      "value": 86.4,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0006",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0014",
+      "display": "Sevara Saidov"
+    },
+    "effectiveDateTime": "2026-05-15T14:14:53.672857Z",
+    "valueQuantity": {
+      "value": 116.2,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0007",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0020",
+      "display": "Madina Tursunov"
+    },
+    "effectiveDateTime": "2026-04-16T14:14:53.672868Z",
+    "valueQuantity": {
+      "value": 61.3,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0008",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0018",
+      "display": "Dilnoza Saidov"
+    },
+    "effectiveDateTime": "2026-04-06T14:14:53.672881Z",
+    "valueQuantity": {
+      "value": 91.0,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0009",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0018",
+      "display": "Dilnoza Saidov"
+    },
+    "effectiveDateTime": "2026-03-31T14:14:53.672896Z",
+    "valueQuantity": {
+      "value": 86.7,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0010",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0004",
+      "display": "Dilnoza Tursunov"
+    },
+    "effectiveDateTime": "2026-04-22T14:14:53.672908Z",
+    "valueQuantity": {
+      "value": 55.3,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0011",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0001",
+      "display": "Aziza Karimov"
+    },
+    "effectiveDateTime": "2026-03-24T14:14:53.672920Z",
+    "valueQuantity": {
+      "value": 134.6,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0012",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0017",
+      "display": "Dilnoza Tursunov"
+    },
+    "effectiveDateTime": "2026-04-17T14:14:53.672932Z",
+    "valueQuantity": {
+      "value": 100.6,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0013",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0010",
+      "display": "Sevara Nazarova"
+    },
+    "effectiveDateTime": "2026-04-17T14:14:53.672962Z",
+    "valueQuantity": {
+      "value": 128.5,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0014",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0005",
+      "display": "Dilnoza Saidov"
+    },
+    "effectiveDateTime": "2026-04-01T14:14:53.672975Z",
+    "valueQuantity": {
+      "value": 55.5,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0015",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0017",
+      "display": "Dilnoza Tursunov"
+    },
+    "effectiveDateTime": "2026-04-11T14:14:53.672987Z",
+    "valueQuantity": {
+      "value": 71.2,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0016",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0001",
+      "display": "Aziza Karimov"
+    },
+    "effectiveDateTime": "2026-03-21T14:14:53.673001Z",
+    "valueQuantity": {
+      "value": 73.1,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0017",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0010",
+      "display": "Sevara Nazarova"
+    },
+    "effectiveDateTime": "2026-05-16T14:14:53.673012Z",
+    "valueQuantity": {
+      "value": 67.0,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0018",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0019",
+      "display": "Madina Akbarov"
+    },
+    "effectiveDateTime": "2026-05-14T14:14:53.673024Z",
+    "valueQuantity": {
+      "value": 91.6,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0019",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0003",
+      "display": "Aziza Nazarova"
+    },
+    "effectiveDateTime": "2026-03-31T14:14:53.673036Z",
+    "valueQuantity": {
+      "value": 101.9,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0020",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0016",
+      "display": "Aziza Nazarova"
+    },
+    "effectiveDateTime": "2026-05-09T14:14:53.673048Z",
+    "valueQuantity": {
+      "value": 109.6,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0021",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0020",
+      "display": "Madina Tursunov"
+    },
+    "effectiveDateTime": "2026-05-06T14:14:53.673062Z",
+    "valueQuantity": {
+      "value": 105.4,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0022",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0007",
+      "display": "Bekzod Saidov"
+    },
+    "effectiveDateTime": "2026-04-30T14:14:53.673077Z",
+    "valueQuantity": {
+      "value": 116.9,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0023",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0012",
+      "display": "Aziza Karimov"
+    },
+    "effectiveDateTime": "2026-03-23T14:14:53.673089Z",
+    "valueQuantity": {
+      "value": 78.6,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0024",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0004",
+      "display": "Dilnoza Tursunov"
+    },
+    "effectiveDateTime": "2026-05-05T14:14:53.673101Z",
+    "valueQuantity": {
+      "value": 58.2,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0025",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0001",
+      "display": "Aziza Karimov"
+    },
+    "effectiveDateTime": "2026-04-14T14:14:53.673117Z",
+    "valueQuantity": {
+      "value": 107.7,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0026",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0008",
+      "display": "Dilnoza Rakhimova"
+    },
+    "effectiveDateTime": "2026-05-15T14:14:53.673141Z",
+    "valueQuantity": {
+      "value": 90.4,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0027",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0002",
+      "display": "Bekzod Saidov"
+    },
+    "effectiveDateTime": "2026-05-15T14:14:53.673154Z",
+    "valueQuantity": {
+      "value": 100.3,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0028",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0011",
+      "display": "Jasur Saidov"
+    },
+    "effectiveDateTime": "2026-04-17T14:14:53.673169Z",
+    "valueQuantity": {
+      "value": 66.9,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0029",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0016",
+      "display": "Aziza Nazarova"
+    },
+    "effectiveDateTime": "2026-04-15T14:14:53.673183Z",
+    "valueQuantity": {
+      "value": 61.6,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0030",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0019",
+      "display": "Madina Akbarov"
+    },
+    "effectiveDateTime": "2026-04-19T14:14:53.673195Z",
+    "valueQuantity": {
+      "value": 108.4,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0031",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0016",
+      "display": "Aziza Nazarova"
+    },
+    "effectiveDateTime": "2026-05-07T14:14:53.673206Z",
+    "valueQuantity": {
+      "value": 51.1,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0032",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0014",
+      "display": "Sevara Saidov"
+    },
+    "effectiveDateTime": "2026-04-22T14:14:53.673220Z",
+    "valueQuantity": {
+      "value": 71.7,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0033",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0002",
+      "display": "Bekzod Saidov"
+    },
+    "effectiveDateTime": "2026-04-08T14:14:53.673232Z",
+    "valueQuantity": {
+      "value": 149.1,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0034",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0004",
+      "display": "Dilnoza Tursunov"
+    },
+    "effectiveDateTime": "2026-04-24T14:14:53.673243Z",
+    "valueQuantity": {
+      "value": 91.4,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0035",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0004",
+      "display": "Dilnoza Tursunov"
+    },
+    "effectiveDateTime": "2026-05-07T14:14:53.673257Z",
+    "valueQuantity": {
+      "value": 64.5,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0036",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0015",
+      "display": "Madina Tursunov"
+    },
+    "effectiveDateTime": "2026-04-22T14:14:53.673269Z",
+    "valueQuantity": {
+      "value": 64.2,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0037",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0015",
+      "display": "Madina Tursunov"
+    },
+    "effectiveDateTime": "2026-03-25T14:14:53.673283Z",
+    "valueQuantity": {
+      "value": 101.2,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0038",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0015",
+      "display": "Madina Tursunov"
+    },
+    "effectiveDateTime": "2026-05-13T14:14:53.673295Z",
+    "valueQuantity": {
+      "value": 97.8,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0039",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0018",
+      "display": "Dilnoza Saidov"
+    },
+    "effectiveDateTime": "2026-05-14T14:14:53.673307Z",
+    "valueQuantity": {
+      "value": 101.3,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0040",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0008",
+      "display": "Dilnoza Rakhimova"
+    },
+    "effectiveDateTime": "2026-04-23T14:14:53.673318Z",
+    "valueQuantity": {
+      "value": 79.3,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0041",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0007",
+      "display": "Bekzod Saidov"
+    },
+    "effectiveDateTime": "2026-03-23T14:14:53.673333Z",
+    "valueQuantity": {
+      "value": 48.8,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0042",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0013",
+      "display": "Aziza Tursunov"
+    },
+    "effectiveDateTime": "2026-04-25T14:14:53.673344Z",
+    "valueQuantity": {
+      "value": 68.3,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0043",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0015",
+      "display": "Madina Tursunov"
+    },
+    "effectiveDateTime": "2026-04-22T14:14:53.673356Z",
+    "valueQuantity": {
+      "value": 90.3,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0044",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0018",
+      "display": "Dilnoza Saidov"
+    },
+    "effectiveDateTime": "2026-04-04T14:14:53.673367Z",
+    "valueQuantity": {
+      "value": 121.8,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0045",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Body weight"
+    },
+    "subject": {
+      "reference": "Patient/patient-0007",
+      "display": "Bekzod Saidov"
+    },
+    "effectiveDateTime": "2026-05-06T14:14:53.673383Z",
+    "valueQuantity": {
+      "value": 108.0,
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0046",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0019",
+      "display": "Madina Akbarov"
+    },
+    "effectiveDateTime": "2026-04-15T14:14:53.673395Z",
+    "valueQuantity": {
+      "value": 98.4,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0047",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0011",
+      "display": "Jasur Saidov"
+    },
+    "effectiveDateTime": "2026-05-16T14:14:53.673407Z",
+    "valueQuantity": {
+      "value": 84.2,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0048",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8480-6",
+          "display": "Systolic blood pressure"
+        }
+      ],
+      "text": "Systolic blood pressure"
+    },
+    "subject": {
+      "reference": "Patient/patient-0017",
+      "display": "Dilnoza Tursunov"
+    },
+    "effectiveDateTime": "2026-05-09T14:14:53.673421Z",
+    "valueQuantity": {
+      "value": 98.1,
+      "unit": "mmHg",
+      "system": "http://unitsofmeasure.org",
+      "code": "mm[Hg]"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0049",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0017",
+      "display": "Dilnoza Tursunov"
+    },
+    "effectiveDateTime": "2026-03-26T14:14:53.673432Z",
+    "valueQuantity": {
+      "value": 64.3,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "id": "observation-0050",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart rate"
+    },
+    "subject": {
+      "reference": "Patient/patient-0020",
+      "display": "Madina Tursunov"
+    },
+    "effectiveDateTime": "2026-04-06T14:14:53.673443Z",
+    "valueQuantity": {
+      "value": 98.1,
+      "unit": "beats/minute",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  }
+]

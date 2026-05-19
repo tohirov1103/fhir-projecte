@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0016",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8867-4",
+        "display": "Heart rate"
+      }
+    ],
+    "text": "Heart rate"
+  },
+  "subject": {
+    "reference": "Patient/patient-0001",
+    "display": "Aziza Karimov"
+  },
+  "effectiveDateTime": "2026-03-21T14:14:53.673001Z",
+  "valueQuantity": {
+    "value": 73.1,
+    "unit": "beats/minute",
+    "system": "http://unitsofmeasure.org",
+    "code": "/min"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0001",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1001"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Karimov",
+      "given": [
+        "Aziza"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1997-05-08",
+  "active": true
+}

@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-0011",
+  "identifier": [
+    {
+      "system": "https://hospital.example/mrn",
+      "value": "MRN-1011"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Saidov",
+      "given": [
+        "Jasur"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1989-06-19",
+  "active": true
+}

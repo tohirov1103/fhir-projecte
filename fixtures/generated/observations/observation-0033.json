@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0033",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8480-6",
+        "display": "Systolic blood pressure"
+      }
+    ],
+    "text": "Systolic blood pressure"
+  },
+  "subject": {
+    "reference": "Patient/patient-0002",
+    "display": "Bekzod Saidov"
+  },
+  "effectiveDateTime": "2026-04-08T14:14:53.673232Z",
+  "valueQuantity": {
+    "value": 149.1,
+    "unit": "mmHg",
+    "system": "http://unitsofmeasure.org",
+    "code": "mm[Hg]"
+  }
+}

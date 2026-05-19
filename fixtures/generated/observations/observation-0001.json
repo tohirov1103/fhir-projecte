@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-0001",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8867-4",
+        "display": "Heart rate"
+      }
+    ],
+    "text": "Heart rate"
+  },
+  "subject": {
+    "reference": "Patient/patient-0015",
+    "display": "Madina Tursunov"
+  },
+  "effectiveDateTime": "2026-05-03T14:14:53.672728Z",
+  "valueQuantity": {
+    "value": 62.0,
+    "unit": "beats/minute",
+    "system": "http://unitsofmeasure.org",
+    "code": "/min"
+  }
+}

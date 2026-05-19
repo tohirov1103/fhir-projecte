@@ -114,12 +114,6 @@ curl -X POST http://localhost:3000/fhir/Patient \
   }'
 ```
 
-## How This Maps To The AI-first Developer Role
-
-This project shows the minimum practical FHIR knowledge needed to work on healthcare data workflows: resource shapes, references, validation errors, search bundles, and service metadata. It also shows Node.js, TypeScript, Docker, Bash, and Python scripting in one small HealthTech-oriented codebase.
-
-LLMs can be used in this project to generate edge-case payloads, review validation logic, summarize failed test output, and propose additional healthcare scenarios. Human review is still required for healthcare correctness, privacy, and interoperability decisions.
-
 ## Limitations And Next Steps
 
 Current limitations:
@@ -139,5 +133,3 @@ Useful next steps:
 - Add `Encounter` and `DiagnosticReport`
 - Add profile validation for a specific implementation guide
 - Add a small LLM-assisted case generation workflow
-# fhir-projecte
-# fhir-projecte
